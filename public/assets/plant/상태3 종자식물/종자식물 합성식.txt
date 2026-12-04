@@ -1,0 +1,54 @@
+1 자메이카소철 (Zamia pumila)
+조합: 고사리 (Fern) + 봉의꼬리 (Equisetum hyemale)
+설명: 고사리의 높은 탄소 흡수 능력과 봉의꼬리의 강력한 수질 정화 특성을 결합. 이 식물은 습지 생태계 복원에 중요한 역할을 하며, 토양 침식 방지와 물 저장 기능을 제공.
+2 플로리다소철 (Zamia integrifolia)
+조합: 고비 (Osmunda fern) + 솔잎란 (Psilotum nudum)
+설명: 고비의 탄소 고정 능력과 솔잎란의 척박한 환경 적응력을 결합. 플로리다소철은 건조한 지역에서도 높은 생존력을 가지며, 토양 유기물을 축적하여 생태계를 지원.
+3 케라토자미아 (Ceratozamia mexicana)
+조합: 우드풀 (Lycopodium clavatum) + 버들참빗 (Selaginella kraussiana)
+설명: 우드풀의 산림 안정화 능력과 버들참빗의 습지 서식지 지원 능력을 합쳐, 열대 지역에서 탄소 고정과 생물 다양성을 높이는 데 기여.
+4 디오온 스피눌로숨 (Dioon spinulosum)
+조합: 석송 (Lycopodium annotinum) + 뱀톱 (Botrychium lunaria)
+설명: 석송의 대기 이산화탄소 흡수와 뱀톱의 초원 생태계 지원 능력을 결합. 이 식물은 산악 지역의 토양 안정성과 생물 다양성 증대에 기여.
+5 마이크로키카스 (Microcycas calocoma)
+조합: 좀속새 (Equisetum scirpoides) + 물쇠뜨기 (Equisetum arvense)
+설명: 좀속새의 수질 정화 능력과 물쇠뜨기의 유기 탄소 축적 능력을 결합. 마이크로키카스는 하천가 생태계 복원과 탄소 동화에 큰 역할을 함.
+6 보웨니아 (Bowenia spectabilis)
+조합: 다람쥐꼬리 (Selaginella uncinata) + 부처손 (Selaginella lepidophylla)
+설명: 다람쥐꼬리의 습지 복원 능력과 부처손의 극한 환경 생존 능력을 결합. 보웨니아는 건조 및 습기 환경 모두에서 생태계 안정성을 지원.
+7 은행나무 (Ginkgo biloba)
+조합: 고사리 (Fern) + 석송 (Lycopodium annotinum)
+설명: 고사리의 생태 복원 능력과 석송의 탄소 고정 능력을 결합. 은행나무는 도시 환경에서도 탄소 흡수와 대기 정화를 효과적으로 수행.
+8 소나무 (Pinus densiflora)
+조합: 고비 (Osmunda fern) + 쇠뜨기 (Equisetum arvense)
+설명: 고비의 높은 탄소 저장 능력과 쇠뜨기의 토양 안정화 능력을 결합. 소나무는 산림 생태계의 핵심종으로, 탄소 흡수와 토양 보호에 기여.
+9 잣나무 (Pinus koraiensis)
+조합: 봉의꼬리 (Equisetum hyemale) + 솔잎란 (Psilotum nudum)
+설명: 봉의꼬리의 수질 정화 능력과 솔잎란의 생태 적응력을 결합. 잣나무는 고산 지대에서 탄소 고정 및 생물 다양성 증진에 기여.
+10 전나무 (Abies koreana)
+조합: 우드풀 (Lycopodium clavatum) + 석송 (Lycopodium annotinum)
+설명: 우드풀의 유기 탄소 축적과 석송의 대기 정화 능력을 결합. 전나무는 추운 지역에서도 생태 복원과 탄소 중립에 기여.
+11 삼나무 (Cryptomeria japonica)
+조합: 뱀톱 (Botrychium lunaria) + 좀속새 (Equisetum scirpoides)
+설명: 뱀톱의 초원 생태 지원 능력과 좀속새의 물가 환경 적응력을 결합. 삼나무는 높은 탄소 흡수 능력으로 산림 생태계의 중심 역할 수행.
+12 벼 (Oryza sativa)
+조합: 다람쥐꼬리 (Selaginella uncinata) + 물속새 (Equisetum fluviatile)
+설명: 다람쥐꼬리의 습지 안정화 능력과 물속새의 수질 정화 특성을 결합. 벼는 논 환경에서 탄소 고정과 물 관리에 기여.
+13 옥수수 (Zea mays)
+조합: 부처손 (Selaginella lepidophylla) + 쇠뜨기 (Equisetum arvense)
+설명: 부처손의 생태 적응력과 물쇠뜨기의 토양 탄소 축적 능력을 결합. 옥수수는 농업 생산성 향상과 대기 정화에 기여.
+14 야자수 (Cocos nucifera)
+조합: 물속새 (Equisetum fluviatile) + 능수쇠뜨기 (Equisetum maximum)
+설명: 물속새의 물가 생태 지원과 능수쇠뜨기의 탄소 흡수 능력을 결합. 야자수는 열대 지역에서 탄소 동화와 해안선 안정화에 중요한 역할.
+15 난초 (Orchidaceae)
+조합: 고사리 (Fern) + 다람쥐꼬리 (Selaginella uncinata)
+설명: 고사리의 습지 생태 복원 능력과 다람쥐꼬리의 서식지 제공 능력을 결합. 난초는 다양한 생물에게 서식지를 제공하며 탄소 고정에 기여.
+16 장미 (Rosa)
+조합: 고비 (Osmunda fern) + 부처손 (Selaginella lepidophylla)
+설명: 고비의 탄소 고정 능력과 부처손의 극한 생존 능력을 결합. 장미는 도시 녹화와 대기 정화에 중요한 역할.
+17해바라기 (Helianthus annuus)
+조합: 봉의꼬리 (Equisetum hyemale) + 쇠뜨기 (Equisetum arvense)
+설명: 봉의꼬리의 수질 정화 특성과 쇠뜨기의 토양 안정화 능력을 결합. 해바라기는 탄소 흡수와 생물 다양성 증대에 기여.
+18민들레 (Taraxacum officinale)
+조합: 솔잎란 (Psilotum nudum) + 물속새 (Equisetum fluviatile)
+설명: 솔잎란의 척박한 환경 적응력과 물속새의 수질 정화 능력을 결합. 민들레는 도시 및 초원 생태계에서 탄소 고정과 생태 복원에 기여.
